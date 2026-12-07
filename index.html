@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090f1a">
+    <meta name="description" content="Щит — корпоративный мессенджер с чатами, звонками, мониторингом и ИИ-агентом Стражник.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Щит · Корпоративный мессенджер">
+    <meta property="og:description" content="Рабочие чаты и звонки для сотрудников. Мониторинг и проверка исправлений для ИТ-команды.">
+    <title>Щит · Корпоративный мессенджер</title>
+    <script>
+      if (!location.hash && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("intro-pending");
+      }
+    </script>
+    <link rel="icon" href="./assets/shield.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./orbit.css">
+    <script type="module" src="./main.js"></script>
+    <script type="module" src="./orbit.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-header__home mono" href="#top">
+        <span class="header-mark" aria-hidden="true"></span>
+        <span>Корпоративный мессенджер</span>
+      </a>
+      <img class="site-header__emblem" src="./assets/shield.svg" alt="" width="40" height="40">
+      <a class="site-header__link" href="#features">Возможности <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="title">
+        <div class="hero-field" aria-hidden="true">
+          <div class="hero-field__orbit"></div>
+          <i></i><i></i><i></i><i></i>
+        </div>
+        <div class="hero-content">
+          <div class="shield-anchor">
+            <div class="shield-stage" aria-hidden="true">
+              <canvas id="shield-canvas"></canvas>
+              <img class="shield-fallback" src="./assets/shield-art.svg" alt="" width="500" height="560" fetchpriority="high">
+            </div>
+          </div>
+          <div class="hero-copy">
+            <h1 id="title" class="hero-title">
+              <span class="sr-only">Щит</span>
+              <span class="hero-title__glyphs mono" aria-hidden="true">##  ##  ##    ##    ##    ##########
+##  ##  ##    ##   ###        ##
+##  ##  ##    ##  ####        ##
+##  ##  ##    ## ## ##        ##
+##  ##  ##    ####  ##        ##
+##  ##  ##    ###   ##        ##
+###########   ##    ##        ##
+         ##</span>
+            </h1>
+            <p class="hero-tagline">Чаты и звонки для команды.<br class="hero-tagline__break"> Мониторинг и Стражник для ИТ.</p>
+          </div>
+        </div>
+        <a class="hero-scroll" href="#features" aria-label="Перейти к возможностям Щита"><span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section id="features" class="features" aria-labelledby="features-title">
+        <div class="features__intro">
+          <h2 id="features-title">Возможности Щита</h2>
+        </div>
+        <div id="feature-orbit" class="feature-orbit"></div>
+        <noscript>
+          <ul class="features__fallback">
+            <li>Личные и групповые чаты с вложениями.</li>
+            <li>Голосовые и видеозвонки один на один и в группах.</li>
+            <li>Мониторинг нагрузки на сервер и доступности сервисов.</li>
+            <li>Стражник разбирает инциденты и готовит исправления в отдельной копии кода.</li>
+            <li>Администратор просматривает изменения и принимает или отклоняет патч.</li>
+          <li>Привязка основного устройства, отдельный вход для администраторов и шифрование локальных данных аккаунта, метрик и отчётов.</li>
+          </ul>
+        </noscript>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span class="site-footer__status mono"><span aria-hidden="true"></span> Рабочий прототип</span>
+      <a href="#top">Наверх <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>

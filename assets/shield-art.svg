@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 560">
+  <defs>
+    <pattern id="hash" width="7.5" height="7.5" patternUnits="userSpaceOnUse">
+      <text x="3.75" y="4.15" dominant-baseline="central" text-anchor="middle" fill="white" font-family="monospace" font-size="10.4" font-weight="700">#</text>
+    </pattern>
+    <mask id="glyphs"><rect width="500" height="560" fill="url(#hash)"/></mask>
+    <linearGradient id="silver" x2="1" y2="1">
+      <stop stop-color="#f0f6ff"/>
+      <stop offset=".44" stop-color="#c4d6ef"/>
+      <stop offset="1" stop-color="#8ca8cf"/>
+    </linearGradient>
+    <g id="shape">
+      <path fill-rule="evenodd" d="M250 14C310 64 398 91 471 91V260C471 387 374 488 250 548C126 488 29 387 29 260V91C102 91 190 64 250 14Z M250 50C190 95 118 115 58 116V260C58 371 143 464 250 517C357 464 442 371 442 260V116C382 115 310 95 250 50Z"/>
+      <path d="M105 150H192L250 252L308 150H395V169L373 175V323L395 339V361H306V340L326 328V226L251 342H249L174 226V328L194 340V361H105V339L127 323V175L105 169Z"/>
+    </g>
+  </defs>
+  <use href="#shape" transform="translate(6 6)" fill="#44618d" mask="url(#glyphs)"/>
+  <use href="#shape" fill="url(#silver)" mask="url(#glyphs)"/>
+</svg>
